@@ -1,19 +1,19 @@
 {
-    "version": "1.12.7",
+    "version": "1.12.8",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.7/floe_1.12.7_windows_amd64.zip",
+            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.8/floe_1.12.8_windows_amd64.zip",
             "bin": [
                 "floe.exe"
             ],
-            "hash": "28e0cde52b6d8a973f1bebd39802e2c5f1100587a664e9131c71b4974c294e00"
+            "hash": "03c8ae4b0ca168b3b2717b384e13b6beda86042589588a9584de688ee9fdde2a"
         },
         "arm64": {
-            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.7/floe_1.12.7_windows_arm64.zip",
+            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.8/floe_1.12.8_windows_arm64.zip",
             "bin": [
                 "floe.exe"
             ],
-            "hash": "b01e6eb15e0d6503a2ec06262b84410f52e09b42f129caffe724e358927a7afb"
+            "hash": "f0bae6cb58628bb2ec456478fce2c44e3b16082f162b5fbca3185da467b5a8ed"
         }
     },
     "homepage": "https://floe.one",
